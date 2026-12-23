@@ -1,0 +1,65 @@
+{
+  "model": "KNeighborsClassifier",
+  "n_neighbors": 3,
+  "best_cv_accuracy": 0.9666666666666668,
+  "cv_folds": 5,
+  "candidate_k_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "accuracy": 0.9333333333333333,
+  "training_samples": 120,
+  "test_samples": 30,
+  "random_state": 42,
+  "classification_report": {
+    "setosa": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "versicolor": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 10.0
+    },
+    "virginica": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 10.0
+    },
+    "accuracy": 0.9333333333333333,
+    "macro avg": {
+      "precision": 0.9444444444444445,
+      "recall": 0.9333333333333332,
+      "f1-score": 0.9326599326599326,
+      "support": 30.0
+    },
+    "weighted avg": {
+      "precision": 0.9444444444444445,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9326599326599326,
+      "support": 30.0
+    }
+  }
+}
